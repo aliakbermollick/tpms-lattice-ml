@@ -57,3 +57,36 @@ authors:
   - family-names: Lin
     given-names: Yirong
     affiliation: "Department of Aerospace and Mechanical Engineering, The University of Texas at El Paso"
+
+preferred-citation:
+  type: article
+  title: "Machine-learning-enabled computational–experimental framework for structure–property mapping in TPMS lattice structures"
+  journal: "The International Journal of Advanced Manufacturing Technology"
+  year: 2026
+  month: 11
+  doi: "10.1007/s00170-026-19415-5"
+  authors:
+    - family-names: Mollick
+      given-names: Ali Akber
+    - family-names: Zaman
+      given-names: Saqlain
+    - family-names: Mahmud
+      given-names: Md Shahjahan
+    - family-names: Mesbah
+      given-names: Maisha
+    - family-names: Lhaden
+      given-names: Tenzin
+    - family-names: Arroyo
+      given-names: Sabina
+    - family-names: Rahman
+      given-names: Asif
+    - family-names: Moriel
+      given-names: Cesar
+    - family-names: Kiekintveld
+      given-names: Christopher
+    - family-names: Hasanyan
+      given-names: Armanj D.
+    - family-names: Tseng
+      given-names: Tzu-Liang
+    - family-names: Lin
+      given-names: Yirong

@@ -13,6 +13,7 @@ mapping in TPMS lattice structures"* (Mollick et al.).
 | `05_shap/` | 2.8, 3.6, Fig 4, S15–S17 | Family-wise KernelSHAP for SE and GPR |
 | `06_bayesian_optimization/` | 2.9, 3.7, Tables 8–9, S2–S5 | Bayesian optimization (50 seeds) and the script for the parallel run |
 | `docs/` | - | Browser calculator for Young's modulus (Stacked Ensemble), served by GitHub Pages |
+| `figures/` | Figs 1, 3, 4, 5; S1–S21 | Figures from the paper with short descriptions (CC BY 4.0) |
 
 ## Online calculator
 Enter the TPMS family, the unit cell sizes UCx, UCy, UCz (2–4 mm) and the wall thickness t (0.30–0.40 mm) to get the
@@ -41,11 +42,19 @@ FE inputs and outputs: `data/`. Experimental data (compression tests, dimensions
 corresponding author on request.
 
 ## License
-The code and data in this repository are released under the MIT License (see `LICENSE`).
+The code and data in this repository are released under the MIT License (see `LICENSE`). The figures in `figures/`
+are reproduced from the open-access paper under the Creative Commons Attribution 4.0 license (CC BY 4.0).
 
 ## Citation
-If you use this repository, please cite it using `CITATION.cff` (GitHub's "Cite this repository" button) and the
-accompanying paper once it is published.
+If you use this repository, please cite the paper:
+
+Mollick, A. A., Zaman, S., Mahmud, M. S., Mesbah, M., Lhaden, T., Arroyo, S., Rahman, A., Moriel, C., Kiekintveld, C.,
+Hasanyan, A. D., Tseng, T.-L., Lin, Y. (2026). Machine-learning-enabled computational–experimental framework for
+structure–property mapping in TPMS lattice structures. *The International Journal of Advanced Manufacturing Technology*.
+https://doi.org/10.1007/s00170-026-19415-5
+
+`CITATION.cff` (GitHub's "Cite this repository" button) gives the same paper citation.
+The archived code and data can be cited with the Zenodo DOI below.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23655240.svg)](https://doi.org/10.5281/zenodo.23655240)
 
